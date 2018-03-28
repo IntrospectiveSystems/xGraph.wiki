@@ -1,5 +1,7 @@
 Welcome to the xGraph-Wiki! This is a repository for general information and guides for using xGraph.
 
+If you're looking for programming guides, see the [Programming Basics](3.1-xGraph-Programming-Basics) and the [Programming Platform](3.2-xGraph-Programming-Platform) guide!
+
 ### What is xGraph?
 xGraph is an executable graph platform. xGraph systems are built up of specialized parts. These parts are fractal in architecture, which allows a system to be as simple or complex as necessary to fit the problem. 
 
