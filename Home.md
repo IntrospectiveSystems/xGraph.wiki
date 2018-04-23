@@ -9,4 +9,4 @@ xGraph supports no-stack development. Each part of an [xGraph System](1.2-System
 
 xGraph facilitates edge control, making development of complex systems easy. The [xGraph core architecture](1.1-xGraph-Core) handles communication between the parts of an xGraph system, using JSON objects to pass messages. 
 
-[Get started building xGraph systems and modules with the xgraph executable.](2.1-Get-started-with-xGraph-Executable-(Command-Line-Interface))
+[Get started building xGraph systems and modules with the xgraph executable.](2.1-Get-started-with-xGraph)
