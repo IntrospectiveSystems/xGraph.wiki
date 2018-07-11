@@ -11,8 +11,9 @@ Source: {
   "Core": "md://modulebroker.xgraphdev.com"
 }
 ```
-- and -
+and
 ```
 Source: {
   "Core": "md://modulebroker.xgraphdev.com:27000"
 }
+```
